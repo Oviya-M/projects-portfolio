@@ -1,7 +1,8 @@
 # 📁 Oviya Muralidharan — Portfolio
 
-Welcome! This portfolio showcases selected projects demonstrating my experience in data analysis, computer vision, and medical technology.
-These projects highlight hands-on work in Python, ML modeling, medical robotics, signal processing, and applied data science.
+Welcome! This portfolio highlights selected projects demonstrating my experience working with structured data, analytics, and complex technical systems.
+
+
 
 ## 🎧 1. Predicting Music Genre Based on Audio Features
 
@@ -26,7 +27,7 @@ Created visualizations and full report + notebook PDF
 Repository: https://github.com/Oviya-M/radiation_reduction_project-copy/tree/main
 
 Description:
-Collaborative ongoing capstone project designing a robotic-assisted system for CT-guided biopsies. I contributed to computer vision integration, ROS2 development, ArUco-based tracking, and documentation.
+Collaborative ongoing capstone project designing a robotic-assisted system for CT-guided biopsies. I contributed to computer vision integration, ROS2 development, ArUco-based tracking, and documentation. This project required coordinating multiple components (vision, transforms, motion planning), reinforcing the importance of clear interfaces, documentation, and system-level thinking.
 
 My Contributions:
 
